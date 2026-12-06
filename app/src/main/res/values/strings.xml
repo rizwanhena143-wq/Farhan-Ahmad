@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Fam Sound Tracker</string>
+    <string name="notification_channel_name">Audio Streaming Playback</string>
+    <string name="notification_channel_description">Keeps synchronized laptop audio streaming active in the background.</string>
+    <string name="notification_streaming_title">Fam Sound Tracker Active</string>
+    <string name="notification_streaming_body">Streaming synchronized audio from %1$s</string>
+    <string name="notification_action_mute">Mute</string>
+    <string name="notification_action_unmute">Unmute</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>

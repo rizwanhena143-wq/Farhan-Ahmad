@@ -1,0 +1,6 @@
+{
+  "name": "Fam Sound Tracker",
+  "description": "Low-latency synchronized Wi-Fi and USB audio streaming from laptop (Windows, macOS, Linux) to Android with independent volume controls and clock synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
